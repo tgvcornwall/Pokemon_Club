@@ -1,0 +1,495 @@
+/* === Flex container for header content === */
+header {
+    background-color: #0d6ddb;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    border-bottom: 4px solid #F5C542;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1em;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header-container h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+.header-container nav ul {
+    display: flex;
+    gap: 1.5em;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.header-container nav a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    padding: 0.5em;
+    transition: color 0.2s ease-in-out;
+}
+
+.header-container nav a:hover {
+    color: #F5C542;
+    font-weight: bold;
+}
+/* === Hero Styles === */
+
+    /* === The opening picture is here. Ask for it and reeplace before next submission === */
+#hero {background-image:url(Pok_Hero.webp);
+    background-size: cover;
+    background-position:center 50%;
+    padding: 14em 6em;
+    color: white;}
+
+.hero_content {text-align:center;
+    background-color: #0d6ddb;
+    border-radius: 8px;
+    max-width: 600px;
+    padding: 1.1em;
+    margin: 0 auto;}
+
+.hero_content h2 {
+    font-size: 2em;
+    margin-bottom: 0.5em;}
+
+.hero_content p {
+    font-size: 1.2em;
+    line-height: 1;}
+
+.hero_content a {
+    background-color: white;
+    color: #0d6ddb;
+    text-decoration: none;
+    padding: 0.5em 1em;
+    border-radius: 4px;
+    font-weight: bold;}
+
+/* === Main Styles === */
+main {background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 1.5em;
+}
+
+h2 {
+    color: #0d6ddb;
+    text-align: center;
+    font-size: 2em;
+}
+
+h3 {
+    color: #D62828;
+}
+
+
+.Theo_Decks img:hover {
+    transform: scale(1.01);
+    color: white;
+}
+
+.Theo_Decks img {
+    margin-left: auto; margin-right: auto; margin-top: auto; margin-bottom: auto;
+}
+
+
+
+/* === QR Code Styles === */
+.QRCODE {
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: center;
+}
+
+
+/* === Homepages box styles === */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2em;}
+
+
+.Mission_Statement_Info {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1em;
+    margin: 1em auto;
+    max-width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+
+.Mission_Statement_Info img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;}
+
+.Mission_Statement_Info h3 {
+    font-size: 1.5em;
+    margin-bottom: 0.5em;}
+
+.Mission_Statement_Info p {
+    font-size: 1.1em;}
+
+.Reasons {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1em;
+    margin: 1em auto;
+    max-width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+
+.Reasons img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;}
+
+.Reasons h3 {
+    font-size: 1.5em;
+    margin-bottom: 0.5em;}
+
+.Reasons p {
+    font-size: 1.1em;}
+
+.president_message {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1em;
+    margin: 1em auto;
+    max-width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+
+.president_message img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;}
+
+.president_message h3 {
+    font-size: 1.5em;
+    margin-bottom: 0.5em;}
+
+.president_message p {
+    font-size: 1.1em;}
+
+.Welcome_homepage {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1em;
+    margin: 1em auto;
+    max-width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+
+.Welcome_homepage img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;}
+
+.Welcome_homepage h3 {
+    font-size: 1.5em;
+    margin-bottom: 0.5em;}
+
+.Welcome_homepage p {
+    font-size: 1.1em;}
+
+
+
+
+
+
+
+
+
+/* === About Page ===*/
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2em;}
+
+.Theo {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1em;
+    margin: 1em auto;
+    max-width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+
+.Theo img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;}
+
+.Theo h3{
+    font-size: 1.5em;
+    margin-bottom: 0.5em;}
+
+.Theo p {
+    font-size: 1.1em;}
+
+
+.Mr_Felczan {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1em;
+    margin: 1em auto;
+    max-width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+
+.Mr_Felczan img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;}
+
+.Mr_Felczan h3{
+    font-size: 1.5em;
+    margin-bottom: 0.5em;}
+
+.Mr_Felczan p {
+    font-size: 1.1em;}
+
+
+
+
+
+
+.Tom {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1em;
+    margin: 1em auto;
+    max-width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+
+.Tom img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;}
+
+.Tom h3{
+    font-size: 1.5em;
+    margin-bottom: 0.5em;}
+
+.Tom p {
+    font-size: 1.1em;}
+
+
+
+
+
+.Sam {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 1em;
+    margin: 1em auto;
+    max-width: 300px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);}
+
+.Sam img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1em;}
+
+.Sam h3{
+    font-size: 1.5em;
+    margin-bottom: 0.5em;}
+
+.Sam p {
+    font-size: 1.1em;}
+
+
+
+.footer {
+    background-color: #000000;
+    color: white;
+    text-align: center;
+    padding: 1.5em;
+    margin-top: 2em;
+    line-height: 1.5;
+}
+
+
+/* === Theo's Decks Mobile Layout === */
+
+@media screen and (max-width: 768px) {
+
+    .Theo_Decks {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5em;
+        padding: 1em;
+    }
+
+    .Theo_Decks img {
+        display: none;
+    }
+
+    .Theo_Decks h3 {
+        text-align: center;
+        margin: 0.5em;
+    }
+
+    .Theo_Decks h3 a {
+        display: inline-block;
+        color: #0d6ddb;
+        text-decoration: none;
+        font-size: 1.2em;
+        padding: 0.5em 1em;
+    }
+
+}
+
+/* === Mobile Navigation === */
+
+@media screen and (max-width: 768px) {
+
+    .header-container {
+        flex-direction: column;
+        gap: 1em;
+    }
+
+    .header-container nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.8em;
+    }
+
+}
+
+
+/* === Events Page === */
+.events {
+    background-color: white;
+}
+
+.events-intro {
+    max-width: 850px;
+    margin: 1em auto 2em;
+    text-align: center;
+    line-height: 1.6;
+    padding: 0 1em;
+}
+
+.events-heading {
+    text-align: center;
+    color: #0d6ddb;
+    font-size: 1.7em;
+    margin-top: 2em;
+}
+
+.events-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2em;
+    padding: 1em;
+}
+
+.event-card {
+    background-color: white;
+    border-top: 5px solid #0d6ddb;
+    border-radius: 8px;
+    padding: 1.5em;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+.event-card h4 {
+    color: #0d6ddb;
+    font-size: 1.3em;
+    margin-top: 0;
+}
+
+.event-date {
+    font-weight: bold;
+    color: #263238;
+}
+
+.event-host {
+    color: rgb(87, 87, 87);
+    font-size: 0.9em;
+}
+
+.event-type {
+    display: inline-block;
+    background-color: #0d6ddb;
+    color: white;
+    padding: 0.4em 0.8em;
+    border-radius: 4px;
+    font-size: 0.85em;
+}
+
+.tournament {
+    background-color: #F5C542;
+    color: #263238;
+}
+
+.completed {
+    border-top-color: #999;
+}
+
+/* === Top-text on pages === */
+.mission-statement {
+    max-width: 850px;
+    margin: 1em auto 2em;
+    text-align: center;
+    line-height: 1.6;
+    padding: 0 1em;
+}
+
+.play-announcement {
+    max-width: 850px;
+    margin: 1em auto 2em;
+    text-align: center;
+    line-height: 1.6;
+    padding: 0 1em;
+}
+
+.decks-announcement {
+    max-width: 850px;
+    margin: 1em auto 2em;
+    text-align: center;
+    line-height: 1.6;
+    padding: 0 1em;
+}
+
+.play-main {
+    max-width: 1000px;
+    margin: 1em auto 2em;
+    text-align: center;
+    line-height: 1.6;
+    padding: 0 1em;
+}
+
+.play-main ul {
+    list-style: none;
+}
+
+
+/* === Decks stuff === */
+.Theo_Decks h3 {
+    text-align: center;
+}
